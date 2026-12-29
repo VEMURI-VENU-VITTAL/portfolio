@@ -1,5 +1,0 @@
-/*
-  Cache the resume and images, not the HTML, so edits go live immediately.
-*/
-/Venu_Vittal_Resume.pdf
-  Cache-Control: public, max-age=3600
