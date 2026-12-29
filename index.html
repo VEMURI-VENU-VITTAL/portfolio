@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venu Vittal Vemuri — Software &amp; AI/ML Engineer</title>
+<meta name="description" content="Software and AI/ML engineer building backend services, LLM applications and cloud systems. Python, FastAPI, AWS, PyTorch.">
+<meta property="og:title" content="Venu Vittal Vemuri — Software &amp; AI/ML Engineer">
+<meta property="og:description" content="Backend services, LLM applications and cloud systems. Python, FastAPI, AWS, PyTorch.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text y='70' x='50' text-anchor='middle' font-size='56' font-family='Georgia,serif' fill='%2338bdf8'>V</text></svg>">
+<style>
+:root{
+  --bg:#0b1220; --panel:#111c2e; --line:#1f2f48;
+  --ink:#e8eef7; --dim:#9aabc2; --accent:#38bdf8; --accent-soft:rgba(56,189,248,.12);
+  --max:960px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+nav .mark{font-weight:700;letter-spacing:.02em;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14.5px}
+nav ul a{color:var(--dim)}
+nav ul a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:640px){nav ul{display:none}}
+
+/* ---------- hero ---------- */
+header{padding:76px 0 56px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(32px,5.4vw,46px);line-height:1.12;letter-spacing:-.02em;font-weight:700}
+.role{color:var(--accent);font-weight:600;margin-top:10px;font-size:clamp(16px,2.4vw,19px)}
+.lede{color:var(--dim);max-width:62ch;margin-top:20px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-size:14.5px;font-weight:600;border:1px solid var(--line);color:var(--ink)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);color:#06121f;border-color:var(--accent)}
+.btn.primary:hover{opacity:.9}
+
+/* ---------- sections ---------- */
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:28px}
+h3{font-size:18px;font-weight:650;letter-spacing:-.01em}
+.meta{color:var(--dim);font-size:14px;margin-top:3px}
+.item{margin-bottom:34px}
+.item:last-child{margin-bottom:0}
+.item ul{margin-top:12px;padding-left:18px;color:var(--dim)}
+.item li{margin-bottom:7px}
+.item li::marker{color:var(--accent)}
+strong{color:var(--ink);font-weight:600}
+
+/* ---------- project cards ---------- */
+.cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.card:hover{border-color:#2d4a6b}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--dim);font-size:15px}
+.card li{margin-bottom:6px}
+.card li::marker{color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.tag{font-size:12px;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:500}
+.links{margin-top:16px;font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
+
+/* ---------- skills ---------- */
+.skills{display:grid;gap:14px}
+.skill-row{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:baseline}
+.skill-row dt{color:var(--ink);font-weight:600;font-size:14.5px}
+.skill-row dd{color:var(--dim);font-size:15px}
+@media(max-width:620px){.skill-row{grid-template-columns:1fr;gap:3px}}
+
+/* ---------- footer ---------- */
+footer{padding:46px 0;color:var(--dim);font-size:14.5px}
+footer .row{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="mark">Venu Vittal Vemuri</span>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Venu Vittal Vemuri</h1>
+    <p class="role">Software Engineer &nbsp;·&nbsp; AI/ML Engineer</p>
+    <p class="lede">
+      I build backend services, LLM applications and cloud systems. Over two years in industry
+      I shipped healthcare automation with Python, FastAPI, RAG and AWS that handled
+      <strong>5,000+ concurrent file uploads</strong> and cut manual medical coding effort by <strong>80%</strong>.
+      AWS Certified Developer, currently an MS Computer Science student at Wright State University.
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:venuvittal.v@gmail.com">Email me</a>
+      <a class="btn" href="Venu_Vittal_Resume.pdf" download>Download resume (PDF)</a>
+      <a class="btn" href="https://github.com/VEMURI-VENU-VITTAL" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/vemuri-venu-vittal-7760a0201/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <div class="cards">
+
+      <article class="card">
+        <h3>AI Incident-Response Assistant</h3>
+        <p class="meta">Event-driven incident diagnosis on AWS</p>
+        <ul>
+          <li>When an app logs an error, CloudWatch triggers a Lambda that gathers the related logs and posts the likely cause, evidence and suggested fix to Slack.</li>
+          <li>Correctly classified <strong>15 of 15</strong> labelled, simulated incidents at a <strong>1.6&nbsp;s median</strong> diagnosis time.</li>
+          <li>Grounded the LLM in 5 runbooks and verified every quoted line against the real logs to catch hallucinated evidence.</li>
+          <li>Timeouts, 3 retries per call, API rate limiting, 18 automated tests, infrastructure as code.</li>
+        </ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">AWS Lambda</span><span class="tag">CloudWatch</span><span class="tag">AWS SAM</span><span class="tag">Gemini API</span><span class="tag">pytest</span></div>
+        <div class="links"><a href="https://github.com/VEMURI-VENU-VITTAL/incident-assistant" target="_blank" rel="noopener">Source →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Drug-Induced Liver Injury Prediction</h3>
+        <p class="meta">Graduate research · molecular ML benchmark</p>
+        <ul>
+          <li>Binary DILI models over <strong>889 DILIrank compounds</strong> (534 concern / 355 no-concern).</li>
+          <li><strong>0.7955 pooled out-of-fold ROC-AUC</strong> with a 1,000-tree Random Forest on radius-3 Morgan fingerprints, stratified 5-fold CV.</li>
+          <li>Benchmarked Random Forest and XGBoost against GCN, GIN, GINE, GraphSAGE and Graph Transformer models.</li>
+          <li>Extended to 162 compounds linked to 246 ToxCast features; reported ROC-AUC, PR-AUC, precision, recall and F1.</li>
+        </ul>
+        <div class="tags"><span class="tag">PyTorch</span><span class="tag">RDKit</span><span class="tag">XGBoost</span><span class="tag">Graph Neural Networks</span><span class="tag">Optuna</span></div>
+        <div class="links"><a href="https://github.com/VEMURI-VENU-VITTAL/DILI_SMILES" target="_blank" rel="noopener">Source →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Real-Time VR Collaboration Platform</h3>
+        <p class="meta">Multi-user shared virtual environments</p>
+        <ul>
+          <li>Session-based rooms with secure session management and persistent room state.</li>
+          <li>WebSocket layer synchronizing positions, rotations and interactions across concurrent participants at low latency.</li>
+          <li>Real-time voice chat with avatar lip animation driven by live audio frequency data.</li>
+        </ul>
+        <div class="tags"><span class="tag">Three.js</span><span class="tag">Spring Boot</span><span class="tag">WebSockets</span><span class="tag">MongoDB</span><span class="tag">Blender</span></div>
+        <div class="links">
+          <a href="https://github.com/VEMURI-VENU-VITTAL/Dc_vr_real_collab_server" target="_blank" rel="noopener">Server →</a>
+          <a href="https://github.com/VEMURI-VENU-VITTAL/vr_real_collab_client" target="_blank" rel="noopener">Client →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Enterprise RAG System</h3>
+        <p class="meta">Multi-document question answering</p>
+        <ul>
+          <li>Retrieval pipeline covering ingestion, text extraction, chunking, embedding generation and vector indexing.</li>
+          <li>Measured retrieval quality with NDCG@K, MAP, MRR, Recall@K and Precision@K to guide chunking and ranking choices.</li>
+        </ul>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">Embeddings</span><span class="tag">Vector search</span><span class="tag">LangChain</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <div class="item">
+      <h3>Software Engineer — Encipher Health</h3>
+      <p class="meta">Mar 2024 – June 2025 · Medical Coding Automation Platform</p>
+      <ul>
+        <li>Developed full-stack features with Java, Spring Boot and Next.js, backed by PostgreSQL and MongoDB.</li>
+        <li>Cut manual medical coding effort by <strong>80%</strong> by building modular Python and FastAPI services, automated data pipelines and LLM/RAG-based code extraction for high-volume healthcare data.</li>
+        <li>Supported <strong>5,000+ concurrent file uploads</strong> and reduced API response latency by <strong>20%</strong> by engineering asynchronous services on AWS (S3, EC2, API Gateway, Cognito, CloudFront).</li>
+        <li>Built REST APIs and pipelines that extract, validate and transform EHR, HL7, FHIR, E2B(R3), JSON and XML data.</li>
+        <li>Developed semantic document search with vector databases (FAISS, ChromaDB) to improve information retrieval.</li>
+        <li>Monitored production with AWS CloudWatch and resolved performance, deployment and integration issues.</li>
+        <li>Prevented regressions with pytest unit and integration tests; containerized services with Docker.</li>
+        <li>Collaborated in Agile teams on system design, code reviews, testing and HIPAA-compliant handling of sensitive data.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Full Stack Developer — Vertace Consultants</h3>
+      <p class="meta">Jan 2023 – Mar 2024</p>
+      <ul>
+        <li>Developed responsive enterprise web applications with React, Next.js, Node.js and TypeScript.</li>
+        <li>Designed REST APIs and microservices integrating third-party APIs, AI services and external data sources.</li>
+        <li>Improved performance through state management, query optimization and SQL/NoSQL data modeling.</li>
+        <li>Implemented secure authentication and authorization; containerized applications with Docker.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research &amp; education</h2>
+    <div class="item">
+      <h3>AI/ML Research Assistant — Wright State University</h3>
+      <p class="meta">Jan 2026 – Present · Drug-Induced Liver Injury prediction</p>
+      <ul>
+        <li>Benchmarking graph neural networks and transformer-based molecular models against fingerprint baselines, with Bayesian hyperparameter optimization and graph–descriptor fusion.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <h3>MS Computer Science — Wright State University, Dayton, OH</h3>
+      <p class="meta">GPA 3.8 / 4.0 · Expected May 2027</p>
+    </div>
+    <div class="item">
+      <h3>BE Computer Science — RMD Engineering College, India</h3>
+      <p class="meta">Graduated April 2024 · AWS Certified Developer – Associate (2026)</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div class="skill-row"><dt>Languages</dt><dd>Python, Java, C++, JavaScript, TypeScript, SQL</dd></div>
+      <div class="skill-row"><dt>AI / ML</dt><dd>PyTorch, TensorFlow, Scikit-learn, XGBoost, RDKit, Hugging Face Transformers, graph neural networks, NLP, Optuna, model evaluation</dd></div>
+      <div class="skill-row"><dt>Generative AI</dt><dd>LLMs, RAG, prompt engineering, LoRA/QLoRA, AI agents, LangChain, LangGraph, LlamaIndex, OpenAI, Azure OpenAI, Gemini API</dd></div>
+      <div class="skill-row"><dt>Backend</dt><dd>FastAPI, Flask, Spring Boot, Node.js, Express.js, REST APIs, WebSockets, microservices</dd></div>
+      <div class="skill-row"><dt>Frontend</dt><dd>React, Next.js, Three.js, HTML5, CSS3</dd></div>
+      <div class="skill-row"><dt>Cloud &amp; DevOps</dt><dd>AWS (Lambda, API Gateway, EC2, S3, IAM, CloudWatch, SAM), Docker, Kubernetes, Kafka, PySpark, CI/CD, Git, Linux</dd></div>
+      <div class="skill-row"><dt>Databases</dt><dd>PostgreSQL, MongoDB, Redis, FAISS, ChromaDB, Pinecone</dd></div>
+      <div class="skill-row"><dt>Fundamentals</dt><dd>Data structures and algorithms, OOP, system design, distributed systems, multithreading, pytest, Agile</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede" style="margin-top:0">
+      Open to software engineering and AI/ML roles. The fastest way to reach me is email.
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:venuvittal.v@gmail.com">venuvittal.v@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/vemuri-venu-vittal-7760a0201/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/VEMURI-VENU-VITTAL" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="Venu_Vittal_Resume.pdf" download>Resume (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <span>© <span id="yr">2026</span> Venu Vittal Vemuri</span>
+    <span>Built as a single static page · hosted on Cloudflare Pages</span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
